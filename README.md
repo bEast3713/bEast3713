@@ -23,11 +23,11 @@ I build full-stack web apps with AI features, and I'm targeting **Google Summer 
 
 ### [FinSight](https://github.com/bEast3713/FinSight)
 AI-powered financial analysis dashboard. Search and compare major companies, view revenue/net-income and stock charts (Recharts, Yahoo Finance data), a computed 0–100 financial health score, 2-year linear-regression revenue/net-income projections, a live news feed, and a context-aware Gemini AI analyst you can ask about margins and trends.
-`Next.js` `TypeScript` `Tailwind CSS` `Recharts` `Gemini API` — deployed on Vercel
+`Next.js` `TypeScript` `Tailwind CSS` `Recharts` `Gemini API` — [live demo](https://fin-sight-gold-two.vercel.app)
 
 ### [LoanClarity](https://github.com/bEast3713/LoanClarity)
 STEM education-loan transparency platform for students in India. Cost dashboard with EMI calculations and loan schemes, an AI advisor (Gemini), Supabase-backed data, and alert signups via n8n webhooks.
-`Next.js` `TypeScript` `Supabase` `Gemini API` `n8n` — deployed on Vercel
+`Next.js` `TypeScript` `Supabase` `Gemini API` `n8n` — [live demo](https://loan-clarity-wheat.vercel.app)
 
 ### [Aeronexa](https://github.com/bEast3713/aeronexa) *(in progress)*
 Website for Aeronexa Interiors, built with Next.js and deployed on Vercel.
