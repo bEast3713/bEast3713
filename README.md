@@ -25,10 +25,10 @@ Lead-scoring system that ranks and prioritises incoming leads so sales follow-up
 
 `Next.js` `TypeScript` `Supabase` `AI scoring`
 
-### Credex — AI cost optimiser
-Tool for analysing and optimising AI/LLM usage costs, helping teams spot waste and choose cheaper models or routes without losing quality. *(Repository currently private.)*
+### [Credex cost optimiser — Meterline](https://github.com/bEast3713/credex-llm-cost-optimizer) — [live](https://meterline-credex-audit.vercel.app)
+Free LLM cost audit for Credex: model right-sizing, prompt caching, batch pricing and credit savings across six providers.
 
-`Next.js` `TypeScript` `AI / LLM APIs` `Cost analytics`
+`JavaScript` `Vercel` `LLM cost analytics`
 
 ## Client work
 
