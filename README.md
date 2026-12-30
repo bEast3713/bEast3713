@@ -1,44 +1,52 @@
-# Hi, I'm Shubh Bansal 👋
+# Hi, I'm Shubh Bansal
 
-**Computer Science (AI & Big Data) student at the University of Wollongong in Dubai** — 2nd year, graduating April 2028. Based in Dubai, originally from Delhi.
+**Full-stack developer building web apps with AI features.** Computer Science student at the University of Wollongong in Dubai (UOWD), class of 2028, based in Dubai.
 
-I build full-stack web apps with AI features, and I'm targeting **Google Summer of Code 2027 (AI/ML)** and software engineering internships.
+**Open to software engineering roles and internships — Dubai or remote.**
 
-- 🎓 BSc Computer Science (AI & Big Data), UOWD — Academic Merit Scholarship
-- 💹 FinTech Coordinator, UOWD Finance Society (since March 2026)
-- 🔭 Currently building: **Aeronexa Interiors** website (Next.js, in progress)
-- 🌱 Learning: applied AI/ML, DSA, open-source contribution
-- 💼 Freelance web development for real clients (below)
-- 📫 LinkedIn: [linkedin.com/in/shxb](https://www.linkedin.com/in/shxb)
+- Portfolio: [shubhb.dev](https://shubhb.dev)
+- LinkedIn: [linkedin.com/in/shxb](https://www.linkedin.com/in/shxb)
+- Freelance web development for real clients (below)
 
-## 🛠️ Tech stack
+## Projects
+
+### [FinSight](https://github.com/bEast3713/FinSight) — [live](https://fin-sight-gold-two.vercel.app)
+AI-powered financial analysis dashboard. Search and compare major companies, view revenue/net-income and stock charts, a computed financial health score, projections, a live news feed and a context-aware Gemini AI analyst.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Recharts` `Gemini API`
+
+### [LoanClarity](https://github.com/bEast3713/LoanClarity) — [live](https://loan-clarity-wheat.vercel.app)
+STEM education-loan transparency platform for students in India, with EMI calculations, loan-scheme comparison, an AI adviser and alert sign-ups.
+
+`Next.js` `TypeScript` `Supabase` `Gemini API` `n8n`
+
+### [SKG lead scoring](https://github.com/bEast3713/skg-lead-scoring) — [live](https://skg-lead-scoring.vercel.app)
+Lead-scoring system that ranks and prioritises incoming leads so sales follow-up focuses on the highest-value prospects first.
+
+`Next.js` `TypeScript` `Supabase` `AI scoring`
+
+### Credex — AI cost optimiser
+Tool for analysing and optimising AI/LLM usage costs, helping teams spot waste and choose cheaper models or routes without losing quality. *(Repository currently private.)*
+
+`Next.js` `TypeScript` `AI / LLM APIs` `Cost analytics`
+
+## Client work
+
+- [Shubh Laabh Logistics — sllpl.com](https://sllpl.com) — client website
+- [APRA: Group of Knowledge — apragok.com](https://apragok.com) — client website
+
+## Tech stack
 
 **Languages:** TypeScript · JavaScript · Python · C++ · SQL
+
 **Frontend:** Next.js · React · Tailwind CSS
-**Backend & data:** Supabase · Firebase · MySQL
-**AI:** Gemini API
+
+**Backend & data:** Supabase · Firebase · MySQL · Node.js
+
+**AI:** Gemini API · LLM features · lead scoring · cost optimisation
+
 **Tools & deployment:** Git · Vercel · Netlify · Docker · VS Code · Cursor
 
-## 🚀 Projects
+## Contact
 
-### [FinSight](https://github.com/bEast3713/FinSight)
-AI-powered financial analysis dashboard. Search and compare major companies, view revenue/net-income and stock charts (Recharts, Yahoo Finance data), a computed 0–100 financial health score, 2-year linear-regression revenue/net-income projections, a live news feed, and a context-aware Gemini AI analyst you can ask about margins and trends.
-`Next.js` `TypeScript` `Tailwind CSS` `Recharts` `Gemini API` — [live demo](https://fin-sight-gold-two.vercel.app)
-
-### [LoanClarity](https://github.com/bEast3713/LoanClarity)
-STEM education-loan transparency platform for students in India. Cost dashboard with EMI calculations and loan schemes, an AI advisor (Gemini), Supabase-backed data, and alert signups via n8n webhooks.
-`Next.js` `TypeScript` `Supabase` `Gemini API` `n8n` — [live demo](https://loan-clarity-wheat.vercel.app)
-
-### [Aeronexa](https://github.com/bEast3713/aeronexa) *(in progress)*
-Website for Aeronexa Interiors, built with Next.js and deployed on Vercel.
-
-## 💼 Freelance work
-
-- [Shubh Laabh Logistics](https://sllpl.com) — client website
-- [APRA: Group of Knowledge](https://apragok.com) — client website
-
-## 🎯 Currently
-
-- Preparing for **GSoC 2027** in AI/ML — looking to land first open-source contributions
-- Open to **SWE / full-stack / applied-AI internships** (Dubai or remote)
-- Practising DSA and building in public, one project at a time
+[shubhb.dev](https://shubhb.dev) · [LinkedIn — shxb](https://www.linkedin.com/in/shxb)
